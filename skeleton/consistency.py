@@ -4,7 +4,6 @@ import json
 
 with open('stems.json', 'r') as file:
     stems_set = json.load(file)
-    print("Stems loaded")
 
 def is_number_token(token: str) -> bool:
     """
